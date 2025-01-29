@@ -1,1 +1,1 @@
-/releases/latest
+[/releases/latest](https://github.com/ckotch47/cerber/releases/latest)
