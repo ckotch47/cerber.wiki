@@ -1,0 +1,1 @@
+[latest release](https://github.com/ckotch47/cerber/releases/latest)
